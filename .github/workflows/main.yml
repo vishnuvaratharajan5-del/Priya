@@ -8,3 +8,6 @@ jobs:
     steps:
         - name: message
           run: echo "Priya Pipeline Running"
+        - uses: actions/setup-python@v6
+          with:
+             python-version: '3.13'
