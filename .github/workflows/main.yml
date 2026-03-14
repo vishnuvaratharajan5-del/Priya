@@ -1,0 +1,10 @@
+name: Priya-Pipeline
+ 
+on: push
+ 
+jobs:
+  Priya-test-job: 
+    runs-on: ubuntu-latest 
+    steps:
+        - name: message
+          run: echo "Priya Pipeline Running"
